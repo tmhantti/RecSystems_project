@@ -5,13 +5,13 @@ _Authors_: Tatu Anttila [@tmhantti](https://github.com/tmhantti), Arttu Kivirant
 
 ##   Current stage of the work 
 
-All required material are committed to the repository for Part II evaluation.
+All required material are committed to the repository for Part III evaluation.
 
 ## Repository contents  
 
 ### Subfolders
 
-* **_report_and_results_** - contains report (*Recommender_Systems_Report.docx*) and results (*Recommender_Systems_Results.xlsm*) assignment files. 
+* **_report_and_results_** - contains report (*Recommender_Systems_Report.docx*), results (*Recommender_Systems_Results.xlsm*) and presentation slides (*Group_6_ Recommender_Systems_Project_Presentation.pptx*). 
 
 * **_plots_**              - contains figures created by the code.
  
