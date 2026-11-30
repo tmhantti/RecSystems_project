@@ -11,7 +11,7 @@ All required material are committed to the repository for Part III evaluation.
 
 ### Subfolders
 
-* **_report_and_results_** - contains report (*Recommender_Systems_Report.docx*), results (*Recommender_Systems_Results.xlsm*) and presentation slides (*Group_6_ Recommender_Systems_Project_Presentation.pptx*). 
+* **_report_and_results_** - contains report (*Recommender_Systems_Report.docx*), results (*Recommender_Systems_Results.xlsm*), presentation slides (*Group_6_ Recommender_Systems_Project_Presentation.pptx*) and peer review reports (*Peer_reviews_by_group_6.docx*). 
 
 * **_plots_**              - contains figures created by the code.
  
