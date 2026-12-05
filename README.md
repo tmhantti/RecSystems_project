@@ -5,7 +5,7 @@ _Authors_: Tatu Anttila [@tmhantti](https://github.com/tmhantti), Arttu Kivirant
 
 ##   Current stage of the work 
 
-All required material are committed to the repository for Part III evaluation.
+All required material are committed to the repository for final evaluation.
 
 ## Repository contents  
 
